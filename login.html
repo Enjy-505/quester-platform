@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quester - Login</title>
+  <link rel="icon" type="image/png" href="images/icon.png" sizes="34x34 16x16"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <input type="checkbox" id="theme-toggle" class="visually-hidden" />
+  <div class="page-wrapper">
+    <header>
+      <nav aria-label="Main Navigation">
+        <a href="index.html" class="brand">
+          <img src="images/icon.png" alt="Quester lightbulb logo" class="brand-logo" />
+          <span>Quester</span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Quiz.html">Example Quiz</a></li>
+          <li><a href="signUp.html">Sign Up</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+
+        <label for="theme-toggle" class="theme-btn" aria-label="Toggle Dark or Light Mode">
+          <span class="label-dark">☀️</span>
+          <span class="label-light">🌙</span>
+        </label>
+      </nav>
+    </header>
+
+    <main class="container">
+      <section class="form-card">
+        <h1>Welcome Back to Quester</h1>
+        <p class="muted">Log in to access your study sets and continue building quizzes.</p>
+
+        <form action="#" method="post">
+          <div class="form-group">
+            <label for="username">Username *</label>
+            <input
+              type="text"
+              id="username"
+              name="username"
+              required
+              minlength="3"
+              placeholder="Enter your username"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="speciality">Speciality *</label>
+            <select id="speciality" name="speciality" required>
+              <option value="">Choose your speciality</option>
+              <option value="algorithms">Algorithms &amp; Data Structures</option>
+              <option value="web-dev">Web Programming (HTML &amp; CSS)</option>
+              <option value="databases">Database Systems</option>
+              <option value="other">Other Subject</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password *</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              required
+              minlength="8"
+              placeholder="Enter your password"
+            />
+          </div>
+
+          <button type="submit" class="btn primary">Login</button>
+
+          <p class="form-footer-link muted">
+            Don't have an account? <a href="signUp.html">Sign up here</a>
+          </p>
+        </form>
+      </section>
+    </main>
+
+   <footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>Quester</strong>
+    </div>
+    <p class="footer-bottom">
+      Interactive quiz platform for students &amp; study teams.
+      <br />
+      Quester — All rights reserved &copy;
+    </p>
+  </div>
+</footer>
+  </div>
+</body>
+
+</html>

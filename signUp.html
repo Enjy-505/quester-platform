@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quester - Sign Up</title>
+        <link rel="icon" type="image/png" href="images/icon.png" sizes="16x16 34x34">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <input type="checkbox" id="theme-toggle" class="visually-hidden">
+    <div class="page-wrapper">
+        <header>
+            <nav aria-label="Main Navigation">
+                <a href="index.html" class="brand">
+                    <img src="images/icon.png" alt="Quester Lightbulb logo" class="brand-logo">
+                    <span>Quester</span>
+                </a>
+<ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="Quiz.html">Example Quiz</a></li>
+      <li><a href="signUp.html" class="active">Sign Up</a></li>
+      <li><a href="contactus.html">Contact Us</a></li>
+    </ul>
+
+    <label for="theme-toggle" class="theme-btn" aria-label="Toggle Dark or Light Mode">
+      <span class="label-dark">☀️</span>
+      <span class="label-light">🌙</span>
+    </label>
+  </nav>
+</header>
+
+<main class="container signup-layout">
+  <section class="form-card">
+    <h1>Create Your Quester Account</h1>
+    <p class="muted">Sign up to start building and organizing your own custom study quizzes.</p>
+
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="full-name">Full Name *</label>
+        <input type="text" id="full-name" name="fullName" required minlength="3" placeholder="Enter your full name" />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" required placeholder="name@example.com" />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password (at least 8 characters, including 1 digit) *</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          required
+          minlength="8"
+          pattern="(?=.*\d).{8,}"
+          title="Use at least 8 characters with at least one number."
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="quiz-category">First Quiz Category *</label>
+        <select id="quiz-category" name="quizCategory" required>
+          <option value="">Choose a subject category</option>
+          <option value="algorithms">Algorithms &amp; Data Structures</option>
+          <option value="web-dev">Web Programming (HTML &amp; CSS)</option>
+          <option value="databases">Database Systems</option>
+          <option value="other">Other Subject</option>
+        </select>
+      </div>
+
+      <label class="checkbox-label">
+        <input type="checkbox" name="confirmRules" required />
+        <span>I agree to the Quester student guidelines *</span>
+      </label>
+
+      <button type="submit" class="btn primary">Create Account &amp; Start Building</button>
+
+      <p class="form-footer-link muted">
+        Already have an account? <a href="login.html">Login here</a>
+      </p>
+    </form>
+  </section>
+
+  <aside class="signup-visual" aria-label="Student studying illustration">
+    <figure>
+    <img src="images/imageforsign.png" alt="Student sitting on a stack of books using a laptop" />
+    </figure>
+    </aside>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>Quester</strong>
+    </div>
+    <p class="footer-bottom">
+      Interactive quiz platform for students &amp; study teams.
+      <br />
+      Quester — All rights reserved &copy;
+    </p>
+  </div>
+</footer>
+    </div>
+</body>
+</html>

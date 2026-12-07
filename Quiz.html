@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quester - Interactive Sample Quiz</title>
+  <link rel="icon" type="image/png" href="images/icon.png" sizes="16x16 34x34">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <input type="checkbox" id="theme-toggle" class="visually-hidden" />
+  <div class="page-wrapper">
+    <header>
+      <nav aria-label="Main Navigation">
+        <a href="Home.html" class="brand">
+          <img src="images/icon.png" alt="Quester lightbulb logo" class="brand-logo">
+          <span>Quester</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Quiz.html" class="active">Example Quiz</a></li>
+          <li><a href="signUp.html">Sign Up</a></li>
+          <li><a href="contactus.html">Contact Us</a></li>
+        </ul>
+        <label for="theme-toggle" class="theme-btn" aria-label="Toggle Dark or Light Mode">
+          <span class="label-dark">☀️</span>
+          <span class="label-light">🌙</span>
+        </label>
+      </nav>
+    </header>
+    <main class="container">
+      <section class="demo-banner" aria-label="Sample Quizzes Overview">
+        <span class="badge">Interactive Demo</span>
+        <h1>Try Sample Quizzes</h1>
+        <p class="muted">
+          Explore how quizzes work on Quester before signing up. This page lets you test sample
+          questions, see instant answer feedback, and view step-by-step explanations.
+        </p>
+        <div class="demo-steps">
+          <div class="demo-step">
+            <strong>1. Pick an Answer</strong>
+            <span class="muted">Click any choice to preview instant visual feedback.</span>
+          </div>
+          <div class="demo-step">
+            <strong>2. Compare Options</strong>
+            <span class="muted">Switch choices anytime to see how right and wrong answers behave.</span>
+          </div>
+          <div class="demo-step">
+            <strong>3. Read Explanation</strong>
+            <span class="muted">Expand <em>Show Explanation</em> below a question to view the breakdown.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stack" aria-label="Mini Quiz 1: Algorithms & Recursion">
+        <div class="card">
+          <div class="card-top">
+            <span class="badge">Mini Quiz 1 • 2 Questions</span>
+            <span class="demo-tag">Algorithms &amp; Recursion</span>
+          </div>
+          <h2>Topic Preview: Algorithms &amp; Recursion</h2>
+          <p class="muted">A quick sample quiz demonstrating problem-solving and recursion concepts.</p>
+        </div>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Quiz 1 — Question 1</span>
+            <span class="demo-tag">Interactive Preview</span>
+          </div>
+          <h2>How many moves are required to solve the Towers Of Hanoi puzzle with 3 disks?</h2>
+          <div class="quiz-options">
+            <label class="option-label wrong">
+              <input type="radio" name="q1" />
+              <span>A) 5 moves</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+            <label class="option-label correct">
+              <input type="radio" name="q1" />
+              <span>B) 7 moves</span>
+              <span class="feedback-text correct-text">Correct answer!</span>
+            </label>
+            <label class="option-label wrong">
+              <input type="radio" name="q1" />
+              <span>C) 6 moves</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+            <label class="option-label wrong">
+              <input type="radio" name="q1" />
+              <span>D) 9 moves</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+          </div>
+          <details>
+            <summary>Show Explanation</summary>
+            <p class="muted" style="margin-top: 8px;">
+              The minimum number of moves for n disks is 2<sup>n</sup> - 1. Thus, for 3 disks we have 8 - 1 = 7 moves.
+            </p>
+          </details>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Quiz 1 — Question 2</span>
+            <span class="demo-tag">Interactive Preview</span>
+          </div>
+          <h2>What happens when a recursive function lacks a reachable base case?</h2>
+          <div class="quiz-options">
+            <label class="option-label wrong">
+              <input type="radio" name="q2" />
+              <span>A) It automatically returns 0</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+            <label class="option-label wrong">
+              <input type="radio" name="q2" />
+              <span>B) The compiler converts it into a while loop</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+            <label class="option-label correct">
+              <input type="radio" name="q2" />
+              <span>C) Infinite recursion leading to a stack overflow</span>
+              <span class="feedback-text correct-text">Correct answer!</span>
+            </label>
+            <label class="option-label wrong">
+              <input type="radio" name="q2" />
+              <span>D) Nothing happens and the compiler runs normally</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+          </div>
+          <details>
+            <summary>Show Explanation</summary>
+            <p class="muted" style="margin-top: 8px;">
+              Each recursive call pushes a new frame onto the call stack until memory is exhausted.
+            </p>
+          </details>
+        </article>
+      </section>
+
+      <section class="stack" aria-label="Mini Quiz 2: Web Foundations" style="margin-top: 28px;">
+        <div class="card">
+          <div class="card-top">
+            <span class="badge">Mini Quiz 2 • 1 Question</span>
+            <span class="demo-tag">Web Foundations</span>
+          </div>
+          <h2>Topic Preview: HTML &amp; Web Basics</h2>
+          <p class="muted">Another sample quiz showing how questions across different subjects look.</p>
+        </div>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="badge">Quiz 2 — Question 1</span>
+            <span class="demo-tag">Interactive Preview</span>
+          </div>
+          <h2>Which HTML element is best suited for a collapsible explanation or extra note?</h2>
+          <div class="quiz-options">
+            <label class="option-label wrong">
+              <input type="radio" name="q3" />
+              <span>A) &lt;marquee&gt;</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+            <label class="option-label correct">
+              <input type="radio" name="q3" />
+              <span>B) &lt;details&gt; with &lt;summary&gt;</span>
+              <span class="feedback-text correct-text">Correct answer!</span>
+            </label>
+            <label class="option-label wrong">
+              <input type="radio" name="q3" />
+              <span>C) &lt;hr&gt;</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+            <label class="option-label wrong">
+              <input type="radio" name="q3" />
+              <span>D) &lt;br&gt;</span>
+              <span class="feedback-text wrong-text">Incorrect — try another option</span>
+            </label>
+          </div>
+          <details>
+            <summary>Show Explanation</summary>
+            <p class="muted" style="margin-top: 8px;">
+              The &lt;details&gt; element creates an interactive disclosure widget, while &lt;summary&gt; defines its
+              visible label.
+            </p>
+          </details>
+        </article>
+      </section>
+
+      <section class="cta-banner" aria-label="Create Your Own Quiz">
+        <h2>Ready to Create Your Own Quizzes?</h2>
+        <p class="muted">
+          Now that you have tried the sample quizzes, create a Quester account to organize custom
+          study sets and share them with your study group.
+        </p>
+        <a href="signUp.html" class="btn primary">Sign Up to Create a Quiz</a>
+      </section>
+    </main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <strong>Quester</strong>
+    </div>
+    <p class="footer-bottom">
+      Interactive quiz platform for students &amp; study teams.
+      <br />
+      Quester — All rights reserved &copy;
+    </p>
+  </div>
+</footer>
+  </div>
+</body>
+</html>
